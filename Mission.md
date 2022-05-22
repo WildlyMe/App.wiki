@@ -18,6 +18,7 @@
 
 ### Future Use Cases (Potential)
 - Journaling and Affirmations
+- Feelings Tracker
 - Notes and TODOs
 - Personal Life-Vision, Values, Goals, Projects, and Plans; Idea Organization and Refinement
 - Scheduling, Reminders, Daily Tasks
