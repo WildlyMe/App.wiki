@@ -14,7 +14,7 @@
   - Meet needs for food, bathroom, comfort
 
 ### Current  Use Case
-- Gently reminds you to take breaks, and reminds you what kinds of breaks you appreciate the most
+- Gently and effectively reminds you to take breaks
 
 ### Future Use Cases (Potential)
 - Journaling and Affirmations
